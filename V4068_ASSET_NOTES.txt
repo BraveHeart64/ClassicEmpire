@@ -1,0 +1,1 @@
+Approved archer and missionary art cropped from user-approved reference composition. Sprite assets are 96x112 with alpha PNGs and magenta-key BMPs. Check religion ID ordering and BMP colorkey in SDL loader. The combat sprite frames use static approved art, not animated action frames. Build and gameplay have not been verified.

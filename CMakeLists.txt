@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(ClassicEmpire VERSION 0.4 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(SDL3 REQUIRED IMPORTED_TARGET sdl3)
+add_executable(classic_empire src/main.cpp)
+target_link_libraries(classic_empire PRIVATE PkgConfig::SDL3)

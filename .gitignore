@@ -1,0 +1,24 @@
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+
+# Archives
+*.zip
+*.tar.gz
+*.tar.xz
